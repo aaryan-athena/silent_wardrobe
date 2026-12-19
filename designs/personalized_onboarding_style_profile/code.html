@@ -1,0 +1,351 @@
+<!DOCTYPE html><html class="h-full bg-surface" lang="en"><head><meta charset="utf-8"><meta content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover" name="viewport"><meta content="mobile_blank" name="shell-type"><title>Silent Closet</title><link href="https://fonts.googleapis.com" rel="preconnect"><link crossorigin href="https://fonts.gstatic.com" rel="preconnect"><link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,600;1,400&amp;family=Plus+Jakarta+Sans:wght@400;500;600;700&amp;display=swap" rel="stylesheet"><link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"><style>@layer base{html,body{width:100%;margin:0;padding:0;background-color:#fcf9f3;color:#1c1c18;font-family:'Plus Jakarta Sans',sans-serif;-webkit-font-smoothing:antialiased;}.pb-safe{padding-bottom:env(safe-area-inset-bottom,0px);}.pt-safe{padding-top:env(safe-area-inset-top,0px);}main>:first-child{margin-top:0!important;}main>:last-child{margin-bottom:0!important;}}::-webkit-scrollbar{display:none;}</style><script src="https://cdn.tailwindcss.com"></script><script id="tailwind-config">tailwind.config = { darkMode: "class", theme: { extend: { "colors": { "primary-fixed-dim": "#d0c4bc", "secondary-fixed": "#f3e0c5", "on-secondary-fixed-variant": "#514532", "secondary-fixed-dim": "#d6c4aa", "on-background": "#1c1c18", "on-primary-fixed-variant": "#4d453f", "tertiary-fixed": "#eee0d3", "background": "#fcf9f3", "surface-bright": "#fcf9f3", "surface-container-highest": "#e5e2dc", "inverse-surface": "#31312d", "primary-fixed": "#ede0d8", "on-error": "#ffffff", "inverse-on-surface": "#f3f0ea", "surface-variant": "#e5e2dc", "on-tertiary-fixed": "#211b13", "primary-container": "#201a15", "on-secondary-container": "#70624d", "on-primary": "#ffffff", "outline": "#7f756f", "surface": "#fcf9f3", "primary": "#000000", "outline-variant": "#d0c4bd", "on-primary-fixed": "#201a15", "on-error-container": "#93000a", "surface-tint": "#655d56", "on-tertiary-fixed-variant": "#4e453c", "on-tertiary": "#ffffff", "on-primary-container": "#8c827b", "inverse-primary": "#d0c4bc", "error-container": "#ffdad6", "tertiary": "#000000", "on-surface-variant": "#4d4540", "tertiary-fixed-dim": "#d1c4b8", "on-secondary": "#ffffff", "surface-dim": "#dcdad4", "on-secondary-fixed": "#231a0a", "surface-container": "#f0eee8", "surface-container-high": "#ebe8e2", "on-surface": "#1c1c18", "surface-container-lowest": "#ffffff", "on-tertiary-container": "#8c8277", "secondary-container": "#f3e0c5", "tertiary-container": "#211b13", "error": "#ba1a1a", "surface-container-low": "#f6f3ed", "secondary": "#6a5d48" }, "borderRadius": { "DEFAULT": "0.125rem", "lg": "0.25rem", "xl": "0.5rem", "full": "0.75rem" }, "spacing": { "gutter-sm": "1rem", "space-md": "1rem", "space-sm": "0.5rem", "space-lg": "1.75rem", "margin": "3rem", "space-xl": "3rem", "space-xs": "0.25rem", "margin-sm": "1.25rem", "gutter": "1.5rem" }, "fontFamily": { "label-editorial": [ "Playfair Display" ], "display-lg-mobile": [ "Playfair Display" ], "headline-lg": [ "Playfair Display" ], "title-lg": [ "Plus Jakarta Sans" ], "body-md": [ "Plus Jakarta Sans" ], "display-md-mobile": [ "Playfair Display" ], "title-md": [ "Plus Jakarta Sans" ], "label-lg": [ "Plus Jakarta Sans" ], "display-lg": [ "Playfair Display" ], "headline-lg-mobile": [ "Playfair Display" ], "headline-md": [ "Playfair Display" ], "label-md": [ "Plus Jakarta Sans" ], "body-sm": [ "Plus Jakarta Sans" ], "display-md": [ "Playfair Display" ], "body-lg": [ "Plus Jakarta Sans" ] }, "fontSize": { "label-editorial": [ "12px", { "lineHeight": "16px", "letterSpacing": "0.14em", "fontWeight": "400" } ], "display-lg-mobile": [ "36px", { "lineHeight": "44px", "letterSpacing": "-0.01em", "fontWeight": "400" } ], "headline-lg": [ "32px", { "lineHeight": "40px", "fontWeight": "500" } ], "title-lg": [ "18px", { "lineHeight": "26px", "letterSpacing": "0.01em", "fontWeight": "600" } ], "body-md": [ "14px", { "lineHeight": "22px", "fontWeight": "400" } ], "display-md-mobile": [ "28px", { "lineHeight": "36px", "letterSpacing": "0em", "fontWeight": "400" } ], "title-md": [ "16px", { "lineHeight": "24px", "fontWeight": "500" } ], "label-lg": [ "13px", { "lineHeight": "18px", "letterSpacing": "0.08em", "fontWeight": "600" } ], "display-lg": [ "56px", { "lineHeight": "64px", "letterSpacing": "-0.02em", "fontWeight": "400" } ], "headline-lg-mobile": [ "24px", { "lineHeight": "32px", "fontWeight": "500" } ], "headline-md": [ "22px", { "lineHeight": "30px", "fontWeight": "500" } ], "label-md": [ "11px", { "lineHeight": "16px", "letterSpacing": "0.06em", "fontWeight": "500" } ], "body-sm": [ "12px", { "lineHeight": "18px", "fontWeight": "400" } ], "display-md": [ "40px", { "lineHeight": "48px", "letterSpacing": "-0.01em", "fontWeight": "400" } ], "body-lg": [ "16px", { "lineHeight": "26px", "fontWeight": "400" } ] } } } };</script><style data-stitch-css-vh="08cd4b111bbde276===
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  ">
+    body {
+      min-height: max(884px, 884px);
+    }
+  </style>
+  </head><body class="bg-surface text-on-surface flex flex-col min-h-full antialiased selection:bg-secondary-fixed selection:text-primary"><main class="flex flex-col relative w-full pt-safe pb-safe min-h-full bg-surface px-margin-sm"><div class="flex flex-col w-full pb-24">
+<!-- Top Progress & Header Bar -->
+<header class="flex flex-col gap-2 pt-2 mb-6">
+<div class="flex items-center justify-between">
+<span class="font-label-editorial text-label-editorial uppercase tracking-[0.18em] text-secondary">
+        Step 1 of 3 — Style Profile
+      </span>
+<button class="font-label-md text-label-md text-on-surface-variant hover:text-on-surface transition-colors py-1 px-2 rounded" type="button">
+        Skip for now
+      </button>
+</div>
+<!-- Fine Progress Track -->
+<div class="w-full h-[2px] bg-surface-container-highest rounded-full overflow-hidden relative">
+<div class="h-full bg-secondary-fixed-dim rounded-full transition-all duration-500 ease-out" id="quiz-progress-bar" style="width: 33.33%;"></div>
+</div>
+</header>
+<!-- Editorial Section Hero Banner (Quiet Atelier Touch) -->
+<section class="flex flex-col gap-1 mb-8">
+<div class="inline-flex items-center gap-2 mb-1">
+<span class="w-1.5 h-1.5 rounded-full bg-secondary"></span>
+<span class="font-label-editorial text-label-editorial text-secondary uppercase tracking-widest">Bespoke Curation</span>
+</div>
+<h1 class="font-headline-lg-mobile text-headline-lg-mobile text-on-surface leading-tight tracking-tight">
+      What are you shopping for?
+    </h1>
+<p class="font-body-md text-body-md text-on-surface-variant max-w-sm mt-1">
+      Select the categories and aesthetics that define your wardrobe for Pune’s private gatherings and celebrations.
+    </p>
+</section>
+<!-- Section 1: Garment Category Multi-Select Cards -->
+<section class="flex flex-col gap-3 mb-9">
+<div class="flex items-center justify-between mb-1">
+<span class="font-label-editorial text-label-editorial uppercase text-secondary tracking-widest">
+        Primary Categories
+      </span>
+<span class="font-label-md text-label-md text-on-surface-variant" id="category-selected-counter">
+        3 selected
+      </span>
+</div>
+<!-- Category 1: Indian Ethnicwear (Selected) -->
+<div class="category-card group relative flex items-center justify-between p-4 rounded-xl bg-surface-container-low transition-all duration-300 cursor-pointer shadow-sm" data-category-card="ethnicwear">
+<div class="flex items-center gap-3.5 min-w-0">
+<div class="category-icon-box w-11 h-11 rounded-lg flex items-center justify-center bg-secondary-container text-on-secondary-container transition-colors shrink-0">
+<span class="material-symbols-outlined text-[22px]">woman</span>
+</div>
+<div class="flex flex-col min-w-0">
+<div class="flex items-center gap-2">
+<span class="font-title-md text-title-md text-on-surface truncate">Indian Ethnicwear</span>
+<span class="font-label-md text-[10px] px-1.5 py-0.5 rounded-full bg-surface-container-high text-secondary">Atelier</span>
+</div>
+<span class="font-body-sm text-body-sm text-on-surface-variant truncate">Sarees, Lehengas, Organza Anarkalis</span>
+</div>
+</div>
+<div class="check-pill w-6 h-6 rounded-full flex items-center justify-center bg-primary text-on-primary transition-all ml-2 shrink-0">
+<span class="material-symbols-outlined text-[16px]">check</span>
+</div>
+</div>
+<!-- Category 2: Indo-Western & Fusion (Selected) -->
+<div class="category-card group relative flex items-center justify-between p-4 rounded-xl bg-surface-container-low transition-all duration-300 cursor-pointer shadow-sm" data-category-card="indo-western">
+<div class="flex items-center gap-3.5 min-w-0">
+<div class="category-icon-box w-11 h-11 rounded-lg flex items-center justify-center bg-secondary-container text-on-secondary-container transition-colors shrink-0">
+<span class="material-symbols-outlined text-[22px]">auto_awesome</span>
+</div>
+<div class="flex flex-col min-w-0">
+<div class="flex items-center gap-2">
+<span class="font-title-md text-title-md text-on-surface truncate">Indo-Western &amp; Fusion</span>
+</div>
+<span class="font-body-sm text-body-sm text-on-surface-variant truncate">Draped Skirts, Cape Sets, Structured Kurtas</span>
+</div>
+</div>
+<div class="check-pill w-6 h-6 rounded-full flex items-center justify-center bg-primary text-on-primary transition-all ml-2 shrink-0">
+<span class="material-symbols-outlined text-[16px]">check</span>
+</div>
+</div>
+<!-- Category 3: Western Formalwear & Gowns (Unselected) -->
+<div class="category-card group relative flex items-center justify-between p-4 rounded-xl bg-surface-container-low transition-all duration-300 cursor-pointer shadow-sm" data-category-card="western-formal">
+<div class="flex items-center gap-3.5 min-w-0">
+<div class="category-icon-box w-11 h-11 rounded-lg flex items-center justify-center bg-surface-container-high text-on-surface-variant transition-colors shrink-0">
+<span class="material-symbols-outlined text-[22px]">apparel</span>
+</div>
+<div class="flex flex-col min-w-0">
+<span class="font-title-md text-title-md text-on-surface truncate">Western Formalwear &amp; Gowns</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant truncate">Red Carpet Column Gowns, Tuxedo Silhouettes</span>
+</div>
+</div>
+<div class="check-pill w-6 h-6 rounded-full flex items-center justify-center bg-surface-container-highest text-surface-container-highest transition-all ml-2 shrink-0">
+<span class="material-symbols-outlined text-[16px]">check</span>
+</div>
+</div>
+<!-- Category 4: Eveningwear & Cocktails (Selected) -->
+<div class="category-card group relative flex items-center justify-between p-4 rounded-xl bg-surface-container-low transition-all duration-300 cursor-pointer shadow-sm" data-category-card="eveningwear">
+<div class="flex items-center gap-3.5 min-w-0">
+<div class="category-icon-box w-11 h-11 rounded-lg flex items-center justify-center bg-secondary-container text-on-secondary-container transition-colors shrink-0">
+<span class="material-symbols-outlined text-[22px]">wine_bar</span>
+</div>
+<div class="flex flex-col min-w-0">
+<span class="font-title-md text-title-md text-on-surface truncate">Eveningwear &amp; Cocktails</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant truncate">Silk Slips, Beaded Corsets, Statement Capes</span>
+</div>
+</div>
+<div class="check-pill w-6 h-6 rounded-full flex items-center justify-center bg-primary text-on-primary transition-all ml-2 shrink-0">
+<span class="material-symbols-outlined text-[16px]">check</span>
+</div>
+</div>
+<!-- Category 5: Bespoke Bridal (Unselected) -->
+<div class="category-card group relative flex items-center justify-between p-4 rounded-xl bg-surface-container-low transition-all duration-300 cursor-pointer shadow-sm" data-category-card="bespoke-bridal">
+<div class="flex items-center gap-3.5 min-w-0">
+<div class="category-icon-box w-11 h-11 rounded-lg flex items-center justify-center bg-surface-container-high text-on-surface-variant transition-colors shrink-0">
+<span class="material-symbols-outlined text-[22px]">diamond</span>
+</div>
+<div class="flex flex-col min-w-0">
+<div class="flex items-center gap-2">
+<span class="font-title-md text-title-md text-on-surface truncate">Bespoke Bridal</span>
+<span class="font-label-md text-[10px] px-1.5 py-0.5 rounded-full bg-secondary-fixed text-on-secondary-fixed-variant">Made to Measure</span>
+</div>
+<span class="font-body-sm text-body-sm text-on-surface-variant truncate">Bridal Trousseau, Custom Zardozi Crafting</span>
+</div>
+</div>
+<div class="check-pill w-6 h-6 rounded-full flex items-center justify-center bg-surface-container-highest text-surface-container-highest transition-all ml-2 shrink-0">
+<span class="material-symbols-outlined text-[16px]">check</span>
+</div>
+</div>
+<!-- Category 6: Fine Accessories & Jewellery (Unselected) -->
+<div class="category-card group relative flex items-center justify-between p-4 rounded-xl bg-surface-container-low transition-all duration-300 cursor-pointer shadow-sm" data-category-card="accessories">
+<div class="flex items-center gap-3.5 min-w-0">
+<div class="category-icon-box w-11 h-11 rounded-lg flex items-center justify-center bg-surface-container-high text-on-surface-variant transition-colors shrink-0">
+<span class="material-symbols-outlined text-[22px]">save_as</span>
+</div>
+<div class="flex flex-col min-w-0">
+<span class="font-title-md text-title-md text-on-surface truncate">Fine Accessories &amp; Jewellery</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant truncate">Polki Chokers, Clutches, Handcrafted Juttis</span>
+</div>
+</div>
+<div class="check-pill w-6 h-6 rounded-full flex items-center justify-center bg-surface-container-highest text-surface-container-highest transition-all ml-2 shrink-0">
+<span class="material-symbols-outlined text-[16px]">check</span>
+</div>
+</div>
+</section>
+<!-- Editorial Visual Intermission: Handloom Insight -->
+<section class="mb-9 p-4 rounded-xl bg-surface-container flex items-center gap-4">
+<div class="w-16 h-20 rounded-lg overflow-hidden shrink-0 bg-surface-container-highest relative">
+<img class="w-full h-full object-cover" data-alt="Close-up delicate ivory and champagne silk saree fabric with intricate zari floral embroidery, high luxury editorial fashion texture lighting, warm studio glow" src="images/image_1.png">
+</div>
+<div class="flex flex-col min-w-0">
+<span class="font-label-editorial text-label-editorial uppercase text-secondary tracking-widest mb-0.5">The Quiet Ethos</span>
+<p class="font-headline-md text-title-md text-on-surface leading-snug">&#34;Luxury is whispered through raw handlooms &amp; meticulous fit.&#34;</p>
+<span class="font-body-sm text-body-sm text-on-surface-variant mt-1">Curated from Koregaon Park &amp; Kalyani Nagar archives.</span>
+</div>
+</section>
+<!-- Section 2: Preferred Aesthetics (Chips) -->
+<section class="flex flex-col gap-3 mb-9">
+<div class="flex flex-col">
+<span class="font-label-editorial text-label-editorial uppercase text-secondary tracking-widest">Aesthetic Language</span>
+<h2 class="font-title-md text-title-md text-on-surface mt-0.5">Select visual expressions you resonate with</h2>
+</div>
+<div class="flex flex-wrap gap-2 pt-1" id="aesthetics-container">
+<!-- Aesthetic 1 (Selected) -->
+<button class="aesthetic-chip flex items-center gap-2 px-3.5 py-2.5 rounded-full bg-primary text-on-primary transition-all duration-200" data-aesthetic-chip="minimalist" type="button">
+<span class="material-symbols-outlined text-[16px]">check</span>
+<span class="font-label-lg text-label-lg">Minimalist</span>
+</button>
+<!-- Aesthetic 2 (Unselected) -->
+<button class="aesthetic-chip flex items-center gap-2 px-3.5 py-2.5 rounded-full bg-surface-container-low text-on-surface hover:bg-surface-container transition-all duration-200" data-aesthetic-chip="traditional" type="button">
+<span class="font-label-lg text-label-lg">Traditional Handloom</span>
+</button>
+<!-- Aesthetic 3 (Selected) -->
+<button class="aesthetic-chip flex items-center gap-2 px-3.5 py-2.5 rounded-full bg-primary text-on-primary transition-all duration-200" data-aesthetic-chip="couture" type="button">
+<span class="material-symbols-outlined text-[16px]">check</span>
+<span class="font-label-lg text-label-lg">Contemporary Couture</span>
+</button>
+<!-- Aesthetic 4 (Unselected) -->
+<button class="aesthetic-chip flex items-center gap-2 px-3.5 py-2.5 rounded-full bg-surface-container-low text-on-surface hover:bg-surface-container transition-all duration-200" data-aesthetic-chip="royal" type="button">
+<span class="font-label-lg text-label-lg">Royal Embellished</span>
+</button>
+<!-- Aesthetic 5 (Unselected) -->
+<button class="aesthetic-chip flex items-center gap-2 px-3.5 py-2.5 rounded-full bg-surface-container-low text-on-surface hover:bg-surface-container transition-all duration-200" data-aesthetic-chip="sustainable" type="button">
+<span class="font-label-lg text-label-lg">Sustainable &amp; Handcrafted</span>
+</button>
+</div>
+</section>
+<!-- Section 3: Occasion Quick Tags -->
+<section class="flex flex-col gap-3 mb-8">
+<div class="flex items-center justify-between">
+<span class="font-label-editorial text-label-editorial uppercase text-secondary tracking-widest">Upcoming Occasions</span>
+<span class="font-label-md text-label-md text-on-surface-variant">Tap to tag</span>
+</div>
+<div class="grid grid-cols-2 gap-2.5" id="occasions-grid">
+<!-- Tag 1: Weddings -->
+<button class="occasion-card flex flex-col p-3 rounded-lg bg-surface-container-low text-left transition-all hover:bg-surface-container" data-occasion="weddings" type="button">
+<div class="flex items-center justify-between mb-1.5">
+<span class="material-symbols-outlined text-secondary text-[20px]">celebration</span>
+<div class="occasion-dot w-2 h-2 rounded-full bg-primary"></div>
+</div>
+<span class="font-title-md text-title-md text-on-surface">Weddings</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant">Pheras, Sangeet &amp; Mehendi</span>
+</button>
+<!-- Tag 2: Cocktail Receptions -->
+<button class="occasion-card flex flex-col p-3 rounded-lg bg-surface-container-low text-left transition-all hover:bg-surface-container" data-occasion="cocktails" type="button">
+<div class="flex items-center justify-between mb-1.5">
+<span class="material-symbols-outlined text-secondary text-[20px]">local_bar</span>
+<div class="occasion-dot w-2 h-2 rounded-full bg-primary"></div>
+</div>
+<span class="font-title-md text-title-md text-on-surface">Cocktail Receptions</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant">High-octane soirées</span>
+</button>
+<!-- Tag 3: Festivals (Diwali/Navratri) -->
+<button class="occasion-card flex flex-col p-3 rounded-lg bg-surface-container-low text-left transition-all hover:bg-surface-container" data-occasion="festivals" type="button">
+<div class="flex items-center justify-between mb-1.5">
+<span class="material-symbols-outlined text-secondary text-[20px]">flare</span>
+<div class="occasion-dot w-2 h-2 rounded-full bg-surface-container-highest"></div>
+</div>
+<span class="font-title-md text-title-md text-on-surface">Festivals</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant">Diwali, Navratri &amp; Eid</span>
+</button>
+<!-- Tag 4: Gala & Black Tie -->
+<button class="occasion-card flex flex-col p-3 rounded-lg bg-surface-container-low text-left transition-all hover:bg-surface-container" data-occasion="gala" type="button">
+<div class="flex items-center justify-between mb-1.5">
+<span class="material-symbols-outlined text-secondary text-[20px]">workspace_premium</span>
+<div class="occasion-dot w-2 h-2 rounded-full bg-surface-container-highest"></div>
+</div>
+<span class="font-title-md text-title-md text-on-surface">Gala &amp; Black Tie</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant">Elite charity evenings</span>
+</button>
+</div>
+</section>
+<!-- Floating Sticky Action Bar -->
+<div class="fixed bottom-4 left-4 right-4 max-w-lg mx-auto z-40">
+<div class="flex items-center gap-3 p-2 bg-surface-container-lowest/90 backdrop-blur-md rounded-full shadow-xl">
+<!-- Back Arrow -->
+<button aria-label="Go Back" class="w-12 h-12 rounded-full flex items-center justify-center bg-surface-container text-on-surface hover:bg-surface-container-high transition-colors shrink-0" type="button">
+<span class="material-symbols-outlined text-[20px]">arrow_back</span>
+</button>
+<!-- Primary Action CTA -->
+<button class="flex-1 h-12 rounded-full bg-primary text-on-primary font-label-lg text-label-lg uppercase tracking-wider flex items-center justify-center gap-2 hover:bg-primary/90 active:scale-[0.99] transition-all px-4" id="continue-onboarding-btn" type="button">
+<span>Continue to Intent &amp; Budget</span>
+<span class="material-symbols-outlined text-[18px]">arrow_forward</span>
+</button>
+</div>
+</div>
+</div>
+<script>
+  (function initOnboardingInteractions() {
+    // 1. Garment Category Toggles
+    const categoryCards = document.querySelectorAll('[data-category-card]');
+    const categoryCounter = document.getElementById('category-selected-counter');
+
+    function updateCategoryCount() {
+      let count = 0;
+      categoryCards.forEach(card => {
+        const check = card.querySelector('.check-pill');
+        if (check.classList.contains('bg-primary')) count++;
+      });
+      if (categoryCounter) {
+        categoryCounter.textContent = `${count} selected`;
+      }
+    }
+
+    categoryCards.forEach(card => {
+      card.addEventListener('click', () => {
+        const check = card.querySelector('.check-pill');
+        const iconBox = card.querySelector('.category-icon-box');
+        const isSelected = check.classList.contains('bg-primary');
+
+        if (isSelected) {
+          // Deselect
+          check.classList.remove('bg-primary', 'text-on-primary');
+          check.classList.add('bg-surface-container-highest', 'text-surface-container-highest');
+          iconBox.classList.remove('bg-secondary-container', 'text-on-secondary-container');
+          iconBox.classList.add('bg-surface-container-high', 'text-on-surface-variant');
+        } else {
+          // Select
+          check.classList.remove('bg-surface-container-highest', 'text-surface-container-highest');
+          check.classList.add('bg-primary', 'text-on-primary');
+          iconBox.classList.remove('bg-surface-container-high', 'text-on-surface-variant');
+          iconBox.classList.add('bg-secondary-container', 'text-on-secondary-container');
+        }
+        updateCategoryCount();
+      });
+    });
+
+    // 2. Aesthetic Chips Toggle
+    const aestheticChips = document.querySelectorAll('[data-aesthetic-chip]');
+    aestheticChips.forEach(chip => {
+      chip.addEventListener('click', () => {
+        const isSelected = chip.classList.contains('bg-primary');
+        if (isSelected) {
+          chip.classList.remove('bg-primary', 'text-on-primary');
+          chip.classList.add('bg-surface-container-low', 'text-on-surface');
+          const checkIcon = chip.querySelector('.material-symbols-outlined');
+          if (checkIcon) checkIcon.remove();
+        } else {
+          chip.classList.remove('bg-surface-container-low', 'text-on-surface');
+          chip.classList.add('bg-primary', 'text-on-primary');
+          if (!chip.querySelector('.material-symbols-outlined')) {
+            const span = document.createElement('span');
+            span.className = 'material-symbols-outlined text-[16px]';
+            span.textContent = 'check';
+            chip.prepend(span);
+          }
+        }
+      });
+    });
+
+    // 3. Occasion Cards Toggle
+    const occasionCards = document.querySelectorAll('.occasion-card');
+    occasionCards.forEach(card => {
+      card.addEventListener('click', () => {
+        const dot = card.querySelector('.occasion-dot');
+        const isSelected = dot.classList.contains('bg-primary');
+        if (isSelected) {
+          dot.classList.remove('bg-primary');
+          dot.classList.add('bg-surface-container-highest');
+        } else {
+          dot.classList.remove('bg-surface-container-highest');
+          dot.classList.add('bg-primary');
+        }
+      });
+    });
+
+    // 4. Continue Step Trigger with subtle feedback
+    const continueBtn = document.getElementById('continue-onboarding-btn');
+    if (continueBtn) {
+      continueBtn.addEventListener('click', () => {
+        const progressBar = document.getElementById('quiz-progress-bar');
+        if (progressBar) {
+          progressBar.style.width = '66.66%';
+        }
+        continueBtn.innerHTML = `
+          <span>Profile Calibrated</span>
+          <span class="material-symbols-outlined text-[18px]">done_all</span>
+        `;
+        setTimeout(() => {
+          continueBtn.innerHTML = `
+            <span>Continue to Intent &amp; Budget</span>
+            <span class="material-symbols-outlined text-[18px]">arrow_forward</span>
+          `;
+        }, 1200);
+      });
+    }
+  })();
+</script></main></body></html>

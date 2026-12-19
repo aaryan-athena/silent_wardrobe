@@ -1,0 +1,70 @@
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Playfair Display", Georgia, serif;
+  --font-sans: "Plus Jakarta Sans", ui-sans-serif, system-ui, sans-serif;
+
+  /* Silent Closet — ivory, espresso, umber, sand */
+  --color-ivory: #fcf9f3;
+  --color-parchment: #f6f3ed;
+  --color-linen: #f0eee8;
+  --color-line: #e5e0d6;
+  --color-line-strong: #d0c4bd;
+  --color-ink: #1c1c18;
+  --color-espresso: #201a15;
+  --color-umber: #6a5d48;
+  --color-taupe: #7f756f;
+  --color-sand: #f3e0c5;
+  --color-sand-deep: #d6c4aa;
+  --color-gold: #a5834f;
+
+  --color-good: #2f6f4f;
+  --color-good-soft: #e5efe8;
+  --color-warn: #94600f;
+  --color-warn-soft: #f6ecd9;
+  --color-bad: #a3302a;
+  --color-bad-soft: #f6e3e0;
+
+  --radius-card: 14px;
+  --shadow-soft: 0 1px 2px rgb(32 26 21 / 0.04), 0 8px 24px -12px rgb(32 26 21 / 0.12);
+  --shadow-lift: 0 2px 4px rgb(32 26 21 / 0.05), 0 18px 40px -16px rgb(32 26 21 / 0.25);
+}
+
+@layer base {
+  html { scroll-behavior: smooth; -webkit-font-smoothing: antialiased; text-rendering: optimizeLegibility; }
+  body { @apply bg-ivory text-ink font-sans; font-size: 15px; }
+  ::selection { background: var(--color-sand); }
+  :focus-visible { outline: 2px solid var(--color-gold); outline-offset: 2px; border-radius: 6px; }
+  input, select, textarea, button { font: inherit; color: inherit; }
+}
+
+@layer components {
+  /* grid children never force the page wider than the screen */
+  .grid > * { min-width: 0; }
+  .eyebrow { @apply text-[11px] font-semibold uppercase tracking-[0.16em] text-umber; }
+  .display { @apply font-display font-normal tracking-tight text-espresso; }
+  .card { @apply bg-white border border-line rounded-[var(--radius-card)]; box-shadow: var(--shadow-soft); }
+  .input {
+    @apply w-full rounded-lg border border-line bg-white px-3.5 py-2.5 text-[15px] text-ink placeholder:text-taupe/70
+      transition focus:border-umber focus:outline-none focus:ring-4 focus:ring-sand/60;
+  }
+  .label { @apply mb-1.5 block text-[13px] font-medium text-ink/80; }
+  .link { @apply text-umber underline decoration-sand-deep underline-offset-4 hover:decoration-umber; }
+  .scroll-x { overflow-x: auto; scrollbar-width: none; }
+  .scroll-x::-webkit-scrollbar { display: none; }
+  .grain {
+    background-image: radial-gradient(rgb(32 26 21 / 0.035) 1px, transparent 1px);
+    background-size: 3px 3px;
+  }
+}
+
+@keyframes rise { from { opacity: 0; transform: translateY(8px); } to { opacity: 1; transform: none; } }
+@keyframes slide-in { from { transform: translateX(-100%); } to { transform: none; } }
+@keyframes fade { from { opacity: 0; } to { opacity: 1; } }
+.animate-rise { animation: rise 0.45s cubic-bezier(.2,.7,.2,1) both; }
+.animate-fade { animation: fade 0.3s ease both; }
+
+@media (prefers-reduced-motion: reduce) {
+  .animate-rise, .animate-fade { animation: none; }
+  * { scroll-behavior: auto !important; transition: none !important; }
+}
